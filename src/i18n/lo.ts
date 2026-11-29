@@ -25,6 +25,7 @@ const lo: Dictionary = {
     password: "ລະຫັດຜ່ານ",
     passwordPlaceholder: "ປ້ອນລະຫັດຜ່ານ",
     submit: "ເຂົ້າສູ່ລະບົບ",
+    invalidError: "ຊື່ຜູ້ໃຊ້ ຫຼື ລະຫັດຜ່ານບໍ່ຖືກຕ້ອງ",
   },
   dashboard: {
     title: "ໜ້າຫຼັກ",

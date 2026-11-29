@@ -36,7 +36,10 @@ export function UserMenu() {
         </DropdownMenuGroup>
         <DropdownMenuSeparator />
         {/* TODO: clear the login token here once auth is implemented */}
-        <DropdownMenuItem onClick={() => router.push("/login")}>
+        <DropdownMenuItem onClick={() => {
+          localStorage.removeItem("token");
+          router.push("/login");
+        }}>
           <LogOut />
           {t.header.logout}
         </DropdownMenuItem>

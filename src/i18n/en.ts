@@ -23,6 +23,7 @@ const en = {
     password: "Password",
     passwordPlaceholder: "Enter your password",
     submit: "Sign in",
+    invalidError: "Incorrect username or password",
   },
   dashboard: {
     title: "Dashboard",
